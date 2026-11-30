@@ -1,0 +1,34 @@
+# Competition files, locally generated artifacts, and row-level predictions
+/data/
+/submissions/
+/outputs/
+/models/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credential*
+*secret*
+*token*
+.venv/
+venv/
+env/
+
+# Serialized model artifacts
+*.pkl
+*.joblib
+*.onnx
+
+# Python/Jupyter generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
